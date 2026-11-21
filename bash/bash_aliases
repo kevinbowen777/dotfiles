@@ -6,9 +6,9 @@
 #
 # Personal $HOME/.bash_aliases file
 # Author: Kevin Bowen <kevin.bowen@gmail.com>
-# Version: 3.0.38
+# Version: 3.0.39
 # Source : http://codeberg.org/kevinbowen/dotfiles
-# Last modified: 20261027
+# Last modified: 20261121
 # ~/.bash_aliases: called by ~/.bashrc
 #
 #  Create symlink in ~/$HOME
@@ -78,7 +78,6 @@ alias drun='./drun'
 alias ea='vi ~/.bash_aliases; source $HOME/.bash_aliases && echo "aliases sourced  --ok."'
 alias ed='ed -p"★ > " --verbose'
 alias egrep='egrep --color=auto'
-alias etym='etym.py'
 alias fd='fdfind'
 alias fixkb='setxkbmap -option caps:escape'
 alias fgrep='fgrep --color=auto'
@@ -129,7 +128,7 @@ alias myip='curl myip.wtf && curl ipv4.text.myip.wtf && curl json.myip.wtf'
 alias myip4='curl ipv4.text.myip.wtf'
 alias myip6='curl myip.wtf'
 alias nb='norwegianblue'
-alias newenv='python3.14 -m venv --prompt . .venv && .venv/bin/pip install -U pip setuptools wheel'
+alias newenv='python3.15 -m venv --prompt . .venv && .venv/bin/pip install -U pip setuptools wheel'
 alias odin='cd ~/dev/projects/learning/odin-project/'
 alias pd='perldoc'
 alias pathdup='echo "$PATH" | tr : "\n" | sort | uniq -d'
