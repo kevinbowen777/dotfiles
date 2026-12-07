@@ -6,9 +6,9 @@
 #
 # Personal $HOME/.bash_aliases file
 # Author: Kevin Bowen <kevin.bowen@gmail.com>
-# Version: 3.0.39
+# Version: 3.0.40
 # Source : http://codeberg.org/kevinbowen/dotfiles
-# Last modified: 20261121
+# Last modified: 20261203
 # ~/.bash_aliases: called by ~/.bashrc
 #
 #  Create symlink in ~/$HOME
@@ -177,10 +177,11 @@ alias toolbox='cd ~/dev/projects/repos/toolbox'
 alias tools='cd ~/dev/projects/repos/toolbox'
 alias trace='traceroute'
 alias ts='~/bin/torrent_search.py'
+alias unbound_stats='sudo unbound-control stats_noreset | grep total'
 alias venv='cd ~/dev/python/venvs'
 alias venvs='cd ~/dev/python/venvs'
-alias vi='/usr/bin/vim'
-# alias vi='/usr/bin/nvim'
+# alias vi='/usr/bin/vim'
+alias vi='/usr/bin/nvim'
 alias vimwik='vi ~/docs/vimwiki/index.md'
 alias ws='~/bin/wiki_search.py'
 alias xdis='xfce4-display-settings'

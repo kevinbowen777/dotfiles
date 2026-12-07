@@ -1,14 +1,16 @@
 # Prior to this being able to work, a section of commands needs to be added
 # to /usr/share/groff/site-tmac/man.local
+# /etc/groff/man.local
+# Use Tab key to set the search, use `n` to advance to next section
 # .\" man.local
-# .\" Add a searchable string before each section header
+# .\" Adds a searchable string before each section header
 # .rn SH SH-orig
 # .de SH
 # .SH-orig \(sc \\$*
 # ..
 # See the following for details:
 # https://russellparker.me/post/2018/03/12/more-man-improvements/
-# created: 20250311
+# created: 20261206
 #command
     # remap tab to search for section
     \t forw-search §\r
